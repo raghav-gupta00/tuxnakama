@@ -1,0 +1,5 @@
+{
+  "idle": { "fps": 10, "loop": true },
+  "backflip": { "fps": 14, "loop": false },
+  "scratch": {"fps": 10, "loop": true }
+}
